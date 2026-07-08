@@ -1,0 +1,17 @@
+# CoachIQ — Streamlit theme
+# Premium dark, enterprise analytics aesthetic. Base values here feed Streamlit's
+# own widgets; the full design system lives in styles/theme.py (injected CSS).
+
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"            # sky accent
+backgroundColor = "#0F172A"         # slate-900
+secondaryBackgroundColor = "#1E293B"  # slate-800 panels
+textColor = "#F8FAFC"
+font = "sans serif"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

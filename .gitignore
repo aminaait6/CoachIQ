@@ -1,0 +1,19 @@
+# Raw datasets — too large / external, never commit
+database.sqlite
+*.sqlite
+data/statsbomb/
+archive/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# NOTE: we intentionally DO commit the small feature-store artifacts
+# (data/feature_store/*.parquet, data/models/*.json — ~4.5 MB) so the app runs
+# out-of-the-box for judges without the 313 MB SQLite or a rebuild.
+# Regenerate them with: python pipeline/build_feature_store.py
